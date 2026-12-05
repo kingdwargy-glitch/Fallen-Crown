@@ -1,0 +1,1 @@
+Copy unit_pack into the project root (res://). Open any .tscn. Attach your existing avatar_2d.gd to its root node to enable IsoUnit methods. Walk animations are idle placeholders. Red units are recolored blue source sprites. Swordsman uses shield source. Captain not included. Adjust sprite offset if needed.

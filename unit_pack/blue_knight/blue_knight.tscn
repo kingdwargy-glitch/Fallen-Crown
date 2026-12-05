@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="SpriteFrames" path="res://unit_pack/blue_knight/frames.tres" id="1"]
+
+[ext_resource type="Script" path="res://avatar_2d.gd" id="2"]
+
+[node name="BlueKnight" type="Node2D"]
+z_index = 1
+script = ExtResource("2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = ExtResource("1")
+animation = &"idle_se"
+autoplay = "idle_se"
+position = Vector2(0, -16)
